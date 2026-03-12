@@ -1,2 +1,2 @@
-# spam-detection
-Spam Detetction by Machine Learing Algorithms
+# Spam-Detection
+Spam Detetction by Machine Learing Algorithms By S M Ibrahim Hossain
